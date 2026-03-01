@@ -1,0 +1,31 @@
+Tree 1 - Initial AVL:
+Root: 78
+    L--- 67
+        L--- 50
+        R--- 75
+    R--- 90
+
+Tree 1 - After Inserting 70:
+Root: 75
+    L--- 67
+        L--- 50
+        R--- 70
+    R--- 78
+        R--- 90
+
+Tree 2 - Initial AVL:
+Root: 50
+    L--- 40
+        L--- 30
+            L--- 10
+        R--- 45
+    R--- 60
+        L--- 55
+
+Tree 2 - After Deleting 55:
+Root: 40
+    L--- 30
+        L--- 10
+    R--- 50
+        L--- 45
+        R--- 60
